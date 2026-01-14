@@ -1,0 +1,16 @@
+﻿
+@using SIM_3_MPA_101.ViewModels.PositionViewModels
+@model PositionCreateVM
+
+
+<form method="post">
+
+    <div class="form-group">
+        <label asp-for="Name">Full Name</label>
+        <input asp-for="Name" class="form-control" placeholder="Enter Name">
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
